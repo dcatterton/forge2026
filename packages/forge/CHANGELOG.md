@@ -1,5 +1,11 @@
 # @tylertech/forge
 
+## 3.14.1
+
+### Patch Changes
+
+- 04335f5: fix(secret): prevent unexpected icon button size when line-height is set to normal
+
 ## 3.14.0
 
 ### Minor Changes
